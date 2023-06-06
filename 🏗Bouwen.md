@@ -1,5 +1,5 @@
 ### Code  rendering stories
-`
+``` javescript
 import type { PageServerLoad } from './$types';
 import { client } from "../../../vendors/utils";
 
@@ -18,4 +18,4 @@ export const load: PageServerLoad = async ({ params }) => {
 	return { ...data.story };
 };
 
-`
+```
