@@ -192,7 +192,7 @@ Wij gaan verder werken op de Ilojo-Bar repo van de FDND-Agency als Contributors.
 
 https://github.com/fdnd-agency/ilojo-bar
 
-![Screenshot 2023-05-08 at 13.20.13.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f10d043a-6c81-4632-a69e-7fcb84650485/Screenshot_2023-05-08_at_13.20.13.png)
+[Screenshot 2023-05-08 at 13.20.13.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f10d043a-6c81-4632-a69e-7fcb84650485/Screenshot_2023-05-08_at_13.20.13.png)
 
 # `Code` analyse
 
