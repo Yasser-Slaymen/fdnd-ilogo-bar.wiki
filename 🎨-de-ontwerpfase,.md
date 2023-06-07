@@ -1,4 +1,5 @@
-### Na de analysefase zijn we verdergegaan met de ontwerpfase, waarin ik een sitemapschets heb gemaakt voor de website. Vervolgens ben ik mijn taken gaan uitvoeren in de ontwerpfase, waarbij ik verantwoordelijk was voor het ontwerpen en bouwen van de story page. Tijdens deze fase heb ik meerdere schetsen gemaakt met behulp van pen en papier om een beter beeld te krijgen van de kleuren, typografie en lay-out die gebruikt moeten worden. Daarnaast heb ik ook enkele breakdown-schetsen gemaakt om specifieke elementen verder uit te werken. Nadat ik klaar was met het schetsen, ben ik overgestapt naar Figma om het ontwerp digitaal uit te werken.
+### de ontwerpfase,
+Na de analysefase zijn we verdergegaan met de ontwerpfase, waarin ik een sitemapschets heb gemaakt voor de website. Vervolgens ben ik mijn taken gaan uitvoeren in de ontwerpfase, waarbij ik verantwoordelijk was voor het ontwerpen en bouwen van de story page. Tijdens deze fase heb ik meerdere schetsen gemaakt met behulp van pen en papier om een beter beeld te krijgen van de kleuren, typografie en lay-out die gebruikt moeten worden. Daarnaast heb ik ook enkele breakdown-schetsen gemaakt om specifieke elementen verder uit te werken. Nadat ik klaar was met het schetsen, ben ik overgestapt naar Figma om het ontwerp digitaal uit te werken.
 
 * ### schetsen Stories page's
 
