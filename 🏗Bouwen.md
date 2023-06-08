@@ -17,4 +17,4 @@ Bij het bouwen van een website met behulp van SvelteKit, TypeScript en Hygraph a
 
 8. Builden en implementeren: Nadat je alle pagina's hebt gemaakt, de inhoud hebt gekoppeld en de code hebt getest, bouw je je SvelteKit-project voor productie. Dit genereert een geoptimaliseerde versie van je website die klaar is om te worden geïmplementeerd op een webserver of een statisch hostingplatform.
 
-9. Onderhoud en updates: Na de lancering van de website
+9. Onderhoud en updates
