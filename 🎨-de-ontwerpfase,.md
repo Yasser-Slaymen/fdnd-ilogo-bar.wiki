@@ -3,6 +3,15 @@ Na de analysefase zijn we verdergegaan met de ontwerpfase, waarin ik een sitemap
 
 * ### schetsen Stories page's
 
+
+In al mijn schetsen was mijn idee om visuele boodschappen te gebruiken met behulp van afbeeldingen, een duidelijke gecentreerde heading bovenaan de pagina en leesbare, niet te lange tekst.
+
+In de eerste schets wilde ik een hero-afbeelding gebruiken die een sterke visuele indruk maakt, gevolgd door de tekst eronder. Hier begint de lezer met de heading, foto en vervolgens de tekst.
+
+In de tweede schets gebruik ik dezelfde elementen, maar wilde ik de afbeelding en tekst naast elkaar plaatsen, zodat de prioriteit gelijk blijft. Ik heb het tekstvak aan de linkerkant van het scherm geplaatst, omdat het gemakkelijker is om vanaf de linkerkant te beginnen met lezen.
+
+In deze laatste schets, die ik heb gekozen, wilde ik meer visuele elementen gebruiken om vanaf het eerste moment een sterkere indruk te maken. Ik gebruik een verticale foto aan de linkerkant van het scherm, gevolgd door een korte tekst die een samenvatting van het verhaal kan geven. Daaronder komt een stuk tekst, gevolgd door afbeelding en tekst. Op deze manier blijft de lezer afwisselen tussen lezen en kijken naar de afbeeldingen, wat zorgt voor een goede gebruikerservaring. Daarnaast definieer ik de lay-out.
+
 1. **Versie 1**
 
 ![WhatsApp Image 2023-06-08 at 12 21 48 AM](https://github.com/Yasser-Slaymen/fdnd-ilogo-bar/assets/90189815/9c17e8a1-e16b-48bc-a897-a40b2281fee2)
