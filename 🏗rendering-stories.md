@@ -19,7 +19,7 @@ export const load: PageServerLoad = async ({ params }) => {
 };
 
 ```
-De bovenstaande code is een TypeScript-module die een load-functie exporteert. Deze functie maakt gebruik van de GraphQL-querytaal om gegevens op te halen van een externe server. Laten we de code stap voor stap uitleggen:
+De bovenstaande code is een module die een load-functie exporteert. Deze functie maakt gebruik van de GraphQL-querytaal om gegevens op te halen van een externe server. Laten we de code stap voor stap uitleggen:
 
 In de eerste regel wordt het type PageServerLoad geïmporteerd uit het ./$types-bestand. Dit type wordt waarschijnlijk ergens anders in het project gedefinieerd en wordt gebruikt om het type van de load-functie te specificeren.
 
