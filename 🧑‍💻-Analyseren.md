@@ -28,8 +28,23 @@ Gebouw in nigera was gesloopt, het doel van de website is een herdenking aan het
 Wat is de leeftijd van de doelgroep?
 
 Wat is de gehele doelgroep?
+## Onderzoek naar Ilojo Bar:
 
-# 🇳🇬 Onderzoek doelgroep van Nigeria
+Ilojo Bar, ook bekend als Olaiya House of Casa do Fernandez, was een historisch monument in Lagos, Nigeria. Het werd gebouwd in de vorm van een bar en restaurant en diende als een plek voor entertainment en ontspanning. Het gebouw werd oorspronkelijk in de 19e eeuw gebouwd door de Fernandez-familie en werd later verkocht aan de Olaiya-familie. In 1956 werd het uitgeroepen tot een nationaal monument door de National Commission for Museum and Monuments (NCMM), het orgaan dat verantwoordelijk is voor de classificatie en benoeming van nationale monumenten in Nigeria.
+
+Helaas is Ilojo Bar in september 2016 gesloopt. Het was het enige overgebleven gebouw met Braziliaanse architectuur in Lagos. Het werd gebouwd in 1855 door terugkerende Afrikaanse slaven uit Zuid-Amerika, velen van hen waren bedreven in de bouw en ambacht. Het gebouw stond bekend om zijn architectonische schoonheid en werd beschouwd als een meesterwerk.
+
+De sloop van Ilojo Bar was een bron van controverse en verdeelde meningen onder de Nigeriaanse bevolking. Sommige mensen geloven dat de sloop werd gemotiveerd door commerciële belangen, terwijl anderen de nalatigheid van de NCMM en het falen om het gebouw te behouden de schuld geven voor de uiteindelijke ondergang ervan. De eigenaren van het gebouw beweerden dat ze tevergeefs contact hadden gezocht met verschillende organisaties en instanties voor het behoud van erfgoed, maar geen respons hadden ontvangen.
+
+De NCMM beweerde dat de sloop niet met de juiste goedkeuring was uitgevoerd. Er waren meerdere pogingen om het gebouw te behouden, waaronder het mobiliseren van museum- en overheidsfunctionarissen, maar de inspanningen waren niet succesvol. Uiteindelijk werd het monument op 11 september 2016 gesloopt door een ontwikkelaar, ondanks de inzet van individuen en overheidsinstanties om het te beschermen.
+
+De sloop van Ilojo Bar had een grote impact op het culturele erfgoed van Nigeria. Het vernietigde een meesterwerk van architectuur en een belangrijke herinnering aan de transatlantische slavenhandel en de afschaffing daarvan. Het gebouw vertegenwoordigde ook de culturele banden tussen Nigeria en de zwarte diaspora, met name Brazilië. De NCMM blijft zich inzetten om Ilojo Bar terug te brengen. Er zijn plannen voor reconstructie en volledig herstel volgens professionele restauratienormen.
+
+De sloop van Ilojo Bar markeerde een keerpunt in het beheer van cultureel erfgoed in Nigeria. Het incident heeft de aandacht gevestigd op de noodzaak om nationale erfgoedbronnen te beschermen en te behouden. De NCMM roept alle Nigerianen op om deel te nemen aan inspanningen om het nationaal erfgoed te redden, beschermen en behouden.
+
+Bron: "Ilojo Bar: A Lost Monument" - Wiki Loves Monuments Nigeria
+
+#  Onderzoek doelgroep van Nigeria
 
 Bij het bouwen van een website voor gebruikers in Nigeria, zijn **Mobile friendly**, **Load times**, **Content, SEO** en **Moedertaal**  belangrijk. 
 
