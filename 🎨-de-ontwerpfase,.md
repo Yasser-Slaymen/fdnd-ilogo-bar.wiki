@@ -4,7 +4,7 @@ Na de analysefase zijn we verdergegaan met de ontwerpfase, waarin ik een sitemap
 * ### schetsen Stories page's
 
 
-In al mijn schetsen was mijn idee om visuele boodschappen te gebruiken met behulp van afbeeldingen, een duidelijke gecentreerde heading bovenaan de pagina en leesbare, niet te lange tekst.
+In alle mijn schetsen was mijn idee om visuele boodschappen te gebruiken met behulp van afbeeldingen, een duidelijke gecentreerde heading bovenaan de pagina en leesbare, niet te lange tekst.
 
 In de eerste schets wilde ik een hero-afbeelding gebruiken die een sterke visuele indruk maakt, gevolgd door de tekst eronder. Hier begint de lezer met de heading, foto en vervolgens de tekst.
 
